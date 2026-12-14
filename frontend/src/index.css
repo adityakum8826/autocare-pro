@@ -1,0 +1,323 @@
+/* =========================================================================
+   8-Theme CSS Variable Engine (4 Light + 4 Dark) — SRS FR-07
+   ========================================================================= */
+
+/* 1. Ocean Blue (Light) */
+:root,
+[data-theme="ocean-blue"] {
+  --primary-50: 240 249 255;
+  --primary-100: 224 242 254;
+  --primary-200: 186 230 253;
+  --primary-300: 125 211 252;
+  --primary-400: 56 189 248;
+  --primary-500: 14 165 233;
+  --primary-600: 2 132 199;
+  --primary-700: 3 105 161;
+  --primary-800: 7 89 133;
+  --primary-900: 12 74 110;
+
+  --bg-app: 241 245 249;
+  --bg-card: 255 255 255;
+  --bg-sidebar: 255 255 255;
+  --bg-subtle: 248 250 252;
+  --border-color: 226 232 240;
+  --text-main: 15 23 42;
+  --text-muted: 100 116 139;
+  color-scheme: light;
+}
+
+/* 2. Classic Indigo (Light) */
+[data-theme="classic-indigo"] {
+  --primary-50: 238 242 255;
+  --primary-100: 224 231 255;
+  --primary-200: 199 210 254;
+  --primary-300: 165 180 252;
+  --primary-400: 129 140 248;
+  --primary-500: 99 102 241;
+  --primary-600: 79 70 229;
+  --primary-700: 67 56 202;
+  --primary-800: 55 48 163;
+  --primary-900: 49 46 129;
+
+  --bg-app: 244 245 251;
+  --bg-card: 255 255 255;
+  --bg-sidebar: 255 255 255;
+  --bg-subtle: 248 249 253;
+  --border-color: 224 228 242;
+  --text-main: 17 24 39;
+  --text-muted: 107 114 128;
+  color-scheme: light;
+}
+
+/* 3. Mint Retail (Light) */
+[data-theme="mint-retail"] {
+  --primary-50: 236 253 245;
+  --primary-100: 209 250 229;
+  --primary-200: 167 243 208;
+  --primary-300: 110 231 183;
+  --primary-400: 52 211 153;
+  --primary-500: 16 185 129;
+  --primary-600: 5 150 105;
+  --primary-700: 4 120 87;
+  --primary-800: 6 95 70;
+  --primary-900: 6 78 59;
+
+  --bg-app: 240 247 244;
+  --bg-card: 255 255 255;
+  --bg-sidebar: 255 255 255;
+  --bg-subtle: 245 250 248;
+  --border-color: 215 232 224;
+  --text-main: 15 31 26;
+  --text-muted: 88 112 104;
+  color-scheme: light;
+}
+
+/* 4. Warm Copper (Light) */
+[data-theme="warm-copper"] {
+  --primary-50: 255 247 237;
+  --primary-100: 255 237 213;
+  --primary-200: 254 215 170;
+  --primary-300: 253 186 116;
+  --primary-400: 251 146 60;
+  --primary-500: 234 88 12;
+  --primary-600: 194 65 12;
+  --primary-700: 154 52 18;
+  --primary-800: 124 45 18;
+  --primary-900: 94 34 15;
+
+  --bg-app: 248 244 240;
+  --bg-card: 255 255 255;
+  --bg-sidebar: 255 253 250;
+  --bg-subtle: 250 246 242;
+  --border-color: 235 224 213;
+  --text-main: 38 26 20;
+  --text-muted: 120 102 91;
+  color-scheme: light;
+}
+
+/* 5. Midnight Slate (Dark) */
+[data-theme="midnight-slate"] {
+  --primary-50: 15 23 42;
+  --primary-100: 30 41 59;
+  --primary-200: 51 65 85;
+  --primary-300: 56 189 248;
+  --primary-400: 56 189 248;
+  --primary-500: 14 165 233;
+  --primary-600: 2 132 199;
+  --primary-700: 3 105 161;
+  --primary-800: 7 89 133;
+  --primary-900: 12 74 110;
+
+  --bg-app: 11 17 32;
+  --bg-card: 18 26 46;
+  --bg-sidebar: 15 22 39;
+  --bg-subtle: 26 36 60;
+  --border-color: 41 54 84;
+  --text-main: 241 245 249;
+  --text-muted: 148 163 184;
+  color-scheme: dark;
+}
+
+/* 6. Cyber RGB (Dark) */
+[data-theme="cyber-rgb"] {
+  --primary-50: 34 16 58;
+  --primary-100: 54 22 92;
+  --primary-200: 109 40 217;
+  --primary-300: 192 132 252;
+  --primary-400: 168 85 247;
+  --primary-500: 147 51 234;
+  --primary-600: 126 34 206;
+  --primary-700: 107 33 168;
+  --primary-800: 88 28 135;
+  --primary-900: 59 7 100;
+
+  --bg-app: 10 9 20;
+  --bg-card: 19 17 36;
+  --bg-sidebar: 15 13 29;
+  --bg-subtle: 28 24 52;
+  --border-color: 55 44 94;
+  --text-main: 245 243 255;
+  --text-muted: 167 161 199;
+  color-scheme: dark;
+}
+
+/* 7. ROG Crimson (Dark) */
+[data-theme="rog-crimson"] {
+  --primary-50: 48 14 20;
+  --primary-100: 76 18 29;
+  --primary-200: 136 19 55;
+  --primary-300: 253 164 175;
+  --primary-400: 251 113 133;
+  --primary-500: 244 63 94;
+  --primary-600: 225 29 72;
+  --primary-700: 190 18 60;
+  --primary-800: 159 18 57;
+  --primary-900: 136 19 55;
+
+  --bg-app: 13 13 17;
+  --bg-card: 22 22 29;
+  --bg-sidebar: 17 17 23;
+  --bg-subtle: 32 32 42;
+  --border-color: 58 45 54;
+  --text-main: 248 248 250;
+  --text-muted: 161 161 175;
+  color-scheme: dark;
+}
+
+/* 8. Emerald Matrix (Dark) */
+[data-theme="emerald-matrix"] {
+  --primary-50: 8 36 27;
+  --primary-100: 12 58 43;
+  --primary-200: 16 95 69;
+  --primary-300: 110 231 183;
+  --primary-400: 52 211 153;
+  --primary-500: 16 185 129;
+  --primary-600: 5 150 105;
+  --primary-700: 4 120 87;
+  --primary-800: 6 95 70;
+  --primary-900: 6 78 59;
+
+  --bg-app: 8 16 14;
+  --bg-card: 14 27 23;
+  --bg-sidebar: 11 21 18;
+  --bg-subtle: 21 39 33;
+  --border-color: 33 66 55;
+  --text-main: 236 253 245;
+  --text-muted: 134 176 160;
+  color-scheme: dark;
+}
+
+/* =========================================================================
+   Shared Component Styles & Print Cleanliness
+   ========================================================================= */
+
+.card-panel {
+  border-radius: 0.75rem;
+  border: 1px solid rgb(var(--border-color));
+  background-color: rgb(var(--bg-card));
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+}
+
+.input-field {
+  width: 100%;
+  border-radius: 0.5rem;
+  border: 1px solid rgb(var(--border-color));
+  background-color: rgb(var(--bg-app));
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: rgb(var(--text-main));
+}
+
+.input-field::placeholder {
+  color: rgb(var(--text-muted));
+}
+
+.input-field:focus {
+  border-color: rgb(var(--primary-500));
+  outline: none;
+  box-shadow: 0 0 0 2px rgb(var(--primary-500) / 0.2);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  background-color: rgb(var(--primary-600));
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  color: #ffffff;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-primary:hover {
+  background-color: rgb(var(--primary-700));
+}
+
+.btn-primary:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgb(var(--border-color));
+  background-color: rgb(var(--bg-card));
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  color: rgb(var(--text-main));
+  transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-secondary:hover {
+  background-color: rgb(var(--bg-subtle));
+}
+
+.btn-secondary:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.btn-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  background-color: #e11d48;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+  color: #ffffff;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  transition: background-color 150ms cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-danger:hover {
+  background-color: #be123c;
+}
+
+.btn-danger:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--border-color));
+  border-radius: 9999px;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

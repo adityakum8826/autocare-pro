@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+backend/build/
+backend/dist/
+*.spec
+
+# Node & Electron
+node_modules/
+frontend/dist/
+desktop/dist/
+desktop/resources/
+
+# IDE
+.idea/
+
+# Local Databases, Secrets & Logs (Zero-Hardcoding Policy)
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.env
+app_security.json
+app_cloud_update_config.json
+backups/
+uploads/
+updates/
